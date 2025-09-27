@@ -1,11 +1,107 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment - 07</title>
+  </head>
+  <body>
+    <!-- Chapter # 43 - 48 -->
+    <button onclick="alertbox()">Click Me</button>
+    <div class="m-images" onclick="greeting()">
+      <img
+        src="https://darlingretail.com/cdn/shop/products/1_7b64958c-304b-43bd-b759-c5366bfa9914_600x.jpg?v=1661581431"
+        alt=""
+        width="200"
+      />
+      <img
+        src="https://m.media-amazon.com/images/I/712SuRmHG4L._UF1000,1000_QL80_.jpg"
+        alt=""
+        width="200"
+      />
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlA3tTvEaxwDcQes1GOJXaY9IIVRSAI_jF0-vpUOUdup4mSJL4ahXh-3N17PpS1PA6uxI&usqp=CAU"
+        alt=""
+        width="200"
+      />
+      <img
+        src="https://tiimg.tistatic.com/fp/1/007/574/vivo-mobile-phone-7-38mm-ultra-smooth-body-170g-light-2-5d-adjusted-outline-for-a-great-hold-703.jpg"
+        alt=""
+        width="200"
+      />
+    </div>
+    <div class="students">
+      <table cellpadding="8" border="1" style="border: 1px solid red">
+        <tr>
+          <td>01</td>
+          <td>John</td>
+          <td onclick="deleterow(this)"><button>Delete</button></td>
+        </tr>
+        <tr>
+          <td>02</td>
+          <td>Faraz</td>
+          <td onclick="deleterow(this)"><button>Delete</button></td>
+        </tr>
+        <tr>
+          <td>03</td>
+          <td>Muhammad Saif</td>
+          <td onclick="deleterow(this)"><button>Delete</button></td>
+        </tr>
+        <tr>
+          <td>04</td>
+          <td>Farooq</td>
+          <td onclick="deleterow(this)"><button>Delete</button></td>
+        </tr>
+        <tr>
+          <td>05</td>
+          <td>Noman</td>
+          <td onclick="deleterow(this)"><button>Delete</button></td>
+        </tr>
+        <tr>
+          <td>06</td>
+          <td>Nawaz Ali</td>
+          <td onclick="deleterow(this)"><button>Delete</button></td>
+        </tr>
+        <tr>
+          <td>07</td>
+          <td>Adil Kalam</td>
+          <td onclick="deleterow(this)"><button>Delete</button></td>
+        </tr>
+        <tr>
+          <td>08</td>
+          <td>Hammad</td>
+          <td onclick="deleterow(this)"><button>Delete</button></td>
+        </tr>
+        <tr>
+          <td>09</td>
+          <td>Arsalan</td>
+          <td onclick="deleterow(this)"><button>Delete</button></td>
+        </tr>
+        <tr>
+          <td>10</td>
+          <td>Hassan</td>
+          <td onclick="deleterow(this)"><button>Delete</button></td>
+        </tr>
+      </table>
+    </div>
+    <!-- QUESTION # 04 sTART -->
+    <div class="mouse">
+        <img
+        src="https://media.licdn.com/dms/image/v2/D4D12AQFGMuFppSOsBw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1721169942257?e=2147483647&v=beta&t=p6DjiutlGGs3r49Nb5ZmhRAiTHeZn_QR7JrgeZP9IsQ"
+        onmouseover="src='https://thumbs.dreamstime.com/z/artificial-intelligence-concept-businesswoman-working-laptop-media-wall-digital-circuit-human-brain-silhouette-bg-215222553.jpg'"
+        onmouseout="src='https://media.licdn.com/dms/image/v2/D4D12AQFGMuFppSOsBw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1721169942257?e=2147483647&v=beta&t=p6DjiutlGGs3r49Nb5ZmhRAiTHeZn_QR7JrgeZP9IsQ'"
+        alt=""
+        width="500"
+        height="300"
+        />
+    </div>
+    <!-- QUESTION # 04 End -->
+    <div class="counter">
+        <h1>Counter</h1>
+        <div id="display">0</div>
+        <button onclick="max()">Increase (+)</button>
+        <button onclick="min()">Decrease (-)</button>
+    </div>
     <script src="app.js"></script>
-</body>
+  </body>
 </html>
